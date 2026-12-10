@@ -1,0 +1,22 @@
+name: Publish to MCP Registry
+on:
+  workflow_dispatch:
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Install MCP publisher
+        run: |
+          set -euo pipefail
+          archive=mcp-publisher_linux_amd64.tar.gz
+          curl --fail --silent --show-error --location --output "$archive" "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.23/$archive"
+          echo "d338561760933e87af6dfce4673b0b9e76d2bb7b954f8d090a9285a77a2d449c  $archive" | sha256sum --check
+          tar --extract --gzip --file "$archive" mcp-publisher
+      - name: Publish Knuffa
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

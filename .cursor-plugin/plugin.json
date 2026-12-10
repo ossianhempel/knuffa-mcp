@@ -1,0 +1,19 @@
+{
+  "name": "knuffa",
+  "displayName": "Knuffa",
+  "version": "1.0.0",
+  "description": "Find, add, schedule, and complete tasks in your Knuffa workspace.",
+  "author": {
+    "name": "Ossian Hempel",
+    "url": "https://knuffa.com"
+  },
+  "homepage": "https://knuffa.com",
+  "repository": "https://github.com/ossianhempel/knuffa-mcp",
+  "logo": "assets/knuffa.png",
+  "keywords": [
+    "productivity",
+    "task-management"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}

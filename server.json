@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ossianhempel/knuffa",
+  "title": "Knuffa",
+  "description": "Find, add, schedule, and complete tasks in your Knuffa workspace.",
+  "version": "1.0.0",
+  "websiteUrl": "https://knuffa.com/support",
+  "repository": {
+    "url": "https://github.com/ossianhempel/knuffa-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://knuffa.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.knuffa.com/mcp"
+    }
+  ]
+}

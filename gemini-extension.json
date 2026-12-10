@@ -1,0 +1,10 @@
+{
+  "name": "knuffa",
+  "version": "1.0.0",
+  "description": "Find, add, schedule, and complete tasks in your Knuffa workspace.",
+  "mcpServers": {
+    "knuffa": {
+      "httpUrl": "https://mcp.knuffa.com/mcp"
+    }
+  }
+}

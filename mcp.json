@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "knuffa": {
+      "type": "http",
+      "url": "https://mcp.knuffa.com/mcp",
+      "placement": "server"
+    }
+  }
+}
